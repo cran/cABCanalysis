@@ -1,12 +1,12 @@
-cc6602965281b530e12331fc0ffccdcb *DESCRIPTION
+4f59d47cbc94cc57c8eb4ad117bf68df *DESCRIPTION
 ae3495639d77fcba9ef3735a1dd479e7 *NAMESPACE
-4812d500526d4a4988203bc7c121cdc6 *R/cABC_analysis.R
+504e733f5ebfc7de09952e095b09e80e *R/cABC_analysis.R
 78d0e58fbdaaa39eae9c018b7e4c3e70 *R/cABC_curve.R
 0963d1d2962e7974238ad0931552593b *R/cABC_plot.R
 d7f87ff2ae6620d17a9f455dda93bc29 *R/cABC_plotGG.R
-4b83e45a64da2facffffd96e33227086 *R/cABC_special_cases.R
+d2ebc966a3d95fb41af1b02f44a56edd *R/cABC_special_cases.R
 4f0ca21ac8efe49d315e47bbc8c38126 *R/globals.R
-173d926e5f42d5ddc73e8b70aaff9688 *README.md
+4778339e64f3c390fbf553e703e274cf *README.md
 84d0f96e05037498e33d64eb37dcde41 *data/SwissInhabitants.rda
 70565c1c60e60225bbfaa0884b48dd84 *man/SwissInhabitants.Rd
 c5e5155704803cfbcebb80d97df7ad01 *man/cABC_analysis.Rd
@@ -16,4 +16,4 @@ c00a20272cd1a4495877b0ce2d9141f5 *man/cABC_plot.Rd
 f76ef6d9282aa02b501c2d82bb7bf36d *man/cABC_plotGG.Rd
 1cbffe84532857747fe28e5ba17aa03a *man/cABC_postprocess_classes.Rd
 a086274d98378fa6b82434ddb10890d8 *tests/testthat.R
-0adfb1e04038c958a717d349951e3eb3 *tests/testthat/test-cABC_analysis.R
+a2cb063ef3bd7d6bfcc019715175cf48 *tests/testthat/test-cABC_analysis.R
